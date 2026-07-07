@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "report": "Report Issue",
+    "track": "Track Complaints",
+    "assistant": "AI Assistant",
+    "schemes": "Scheme Finder"
+  },
+  "home": {
+    "heroTitle": "Empowering Every Citizen",
+    "heroSubtitle": "Your digital gateway to government services and civic engagement in India.",
+    "getStarted": "Get Started",
+    "quickActions": "Quick Actions",
+    "greeting": "Good Morning, Bharat!",
+    "assist": "How can we assist your civic needs today?",
+    "searchPlaceholder": "Search for Aadhaar, Ration Card...",
+    "recentActivity": "Recent Activity",
+    "viewAll": "View All",
+    "assistantPromoTitle": "Need help with government services?",
+    "assistantPromoDesc": "Our AI can guide you through any application process in your language.",
+    "startChatting": "Start Chatting",
+    "assistantOnline": "Assistant Online",
+    "actionIdentityDesc": "Update address, link PAN, or request a duplicate PVC card.",
+    "actionCertificates": "Certificates",
+    "actionCertificatesDesc": "Apply for Birth, Caste, or Marriage certificates with local MC.",
+    "actionRation": "Ration & Food Security",
+    "actionRationDesc": "Check NFSA eligibility and find nearest Fair Price Shops.",
+    "actionReportDesc": "Report potholes, water leaks, or garbage collection issues."
+  },
+  "services": {
+    "title": "Government Services Directory",
+    "subtitle": "Explore and apply for essential government services easily.",
+    "searchPlaceholder": "Search services (e.g., Aadhaar, PAN card)...",
+    "noResults": "No services found matching your search.",
+    "categories": {
+      "all": "All Services",
+      "identity": "Identity & Documents",
+      "health": "Health & Welfare",
+      "finance": "Finance & Banking",
+      "education": "Education & Skills",
+      "housing": "Housing & Infrastructure"
+    },
+    "details": {
+      "eligibility": "Eligibility",
+      "documents": "Required Documents",
+      "steps": "Step-by-Step Guide",
+      "applyNow": "Apply on Official Portal"
+    },
+    "selectService": "Select a service to begin"
+  },
+  "report": {
+    "title": "Report a Civic Issue",
+    "subtitle": "Help improve your neighborhood by reporting public infrastructure issues.",
+    "form": {
+      "category": "Issue Category",
+      "description": "Description",
+      "descPlaceholder": "Describe the issue in detail...",
+      "location": "Location / Landmark",
+      "locPlaceholder": "Area / Landmark",
+      "photo": "Upload Photo (Optional)",
+      "uploadPhoto": "Upload photo",
+      "submit": "Submit Complaint",
+      "success": "Complaint submitted successfully!"
+    },
+    "categories": {
+      "pothole": "Pothole",
+      "streetlight": "Broken Streetlight",
+      "garbage": "Garbage Pile",
+      "water": "Water Leakage",
+      "other": "Other Issues"
+    }
+  },
+  "track": {
+    "title": "Track Your Complaints",
+    "subtitle": "Stay updated on the status of your reported issues.",
+    "status": {
+      "submitted": "Submitted",
+      "inReview": "In Review",
+      "resolved": "Resolved"
+    },
+    "empty": "You haven't reported any issues yet."
+  },
+  "assistant": {
+    "title": "AI Civic Assistant",
+    "placeholder": "Ask me about schemes, documents, or how to report issues...",
+    "disclaimer": "This is an AI assistant. Please verify critical information on official portals.",
+    "suggestions": [
+      "How do I update my Aadhaar?",
+      "What are the benefits of PM Awas Yojana?",
+      "How to apply for a PAN card?",
+      "List documents for a birth certificate"
+    ],
+    "loading": "Thinking...",
+    "clearChat": "Clear Chat",
+    "poweredBy": "Powered by Gemini AI • Responses in {{language}}",
+    "error": "Sorry, I encountered an error. Please try again later."
+  },
+  "schemes": {
+    "title": "Personalized Scheme Finder",
+    "subtitle": "Answer a few questions to find schemes tailored to your profile.",
+    "quiz": {
+      "age": "Your Age",
+      "occupation": "Occupation",
+      "income": "Annual Income Range",
+      "state": "Your State",
+      "category": "Category",
+      "findSchemes": "Find Schemes for Me",
+      "step": "Step {{current}} of {{total}}",
+      "complete": "{{percentage}}% Complete",
+      "placeholder": "Type here...",
+      "continue": "Continue"
+    },
+    "results": {
+      "title": "Recommended Schemes",
+      "reason": "Why this fits you:",
+      "retake": "Retake Quiz",
+      "recommended": "Recommended"
+    },
+    "error": {
+      "fetch": "Something went wrong while finding schemes. Please try again."
+    }
+  },
+  "common": {
+    "tryAgain": "Try Again"
+  },
+  "footer": {
+    "copyright": "© {{year}} Ministry of Electronics & IT • Government of India",
+    "privacy": "Privacy",
+    "accessibility": "Accessibility",
+    "portalLogin": "Portal Login"
+  }
+}

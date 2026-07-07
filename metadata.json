@@ -1,0 +1,8 @@
+{
+  "name": "Smart Bharat",
+  "description": "An AI-powered civic companion for Indian citizens to understand government services, report issues, and track complaints in multiple languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
